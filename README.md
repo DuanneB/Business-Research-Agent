@@ -26,3 +26,23 @@ The result is saved to `brief.md`.
 
 ## Limitations
 Citations show where to check, not that a claim is correct. The agent reads short search snippets, and some searches may return nothing. Verify important facts yourself.
+
+## Guardrails (Quest 2)
+File: `4guardrails/guardrailagent.py`
+
+- Step limit: 6 steps
+- Allowed tools: search, write, publish
+- Cost cap: $0.01
+- Human approval before publishing
+
+Demo: `python 4guardrails/guardrailagent.py demo`
+
+## Evaluation (final quest)
+Tested on 10 companies:
+
+- Accuracy: 90% (9 of 10)
+- Average time: 10.4 seconds, excluding approval
+- Average cost: about $0.00084 (estimated)
+- Limitation: for a fictional company, it still suggested unrelated growth ideas
+
+Built with help from AI (Claude).
