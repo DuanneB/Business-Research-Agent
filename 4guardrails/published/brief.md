@@ -1,36 +1,26 @@
-# Business brief: Zarks Burger
+# Business brief: Zorblat Quantum Noodles Inc.
+- [UNVERIFIED] No reliable information was found regarding a company named "Zorblat Quantum Noodles Inc." in the provided sources.
+
 ## What they sell
-- They offer "massive and flavorful burgers" [6] including the signature "Ultimate Burger" [3].
-- The menu features "special creations like the V-Burger" [6].
-- They provide "assorted sides such as mozzarella sticks" [6] and "flavored fries" [6].
-- Customers can also order "Boneless Chicken with Rice" [3].
+- [UNVERIFIED] No reliable information was found.
 
 ## Who their customers are
-- [UNVERIFIED] The brand appeals to a "dedicated customer base" [1].
-- They target families by providing "reasons to bring the whole family" [3].
-- [UNVERIFIED] The chain is "suitable for group dining" [6].
+- [UNVERIFIED] No reliable information was found.
 
 ## Online presence
-- [UNVERIFIED] They maintain an official page on "Facebook" [3] and "Instagram" [9].
-- [UNVERIFIED] The company is active on "TikTok" [8] and "X" [7].
-- They use these platforms to share "exclusive promos and unbeatable deals" [10].
+- [UNVERIFIED] No reliable information was found.
 
 ## 3 growth ideas
-- [UNVERIFIED] [IDEA] Expand loyalty programs specifically for families to capitalize on their existing "Kids Eat Free" promotion strategy [3].
-- [IDEA] Increase market penetration in southern regions by leveraging their status as the "country’s only national casual dining burger chain" [11].
-- [UNVERIFIED] [IDEA] Develop a mobile ordering application to improve delivery efficiency for their "best-selling dishes" [1].
+- [IDEA] [UNVERIFIED] Launch a digital art initiative [5] "Where noodles of thoughts become little universes" [5].
+- [IDEA] [UNVERIFIED] Expand into the instant food sector [3] "growing at a 4.4% CAGR through 2035" [3].
+- [IDEA] [UNVERIFIED] Invest in quantum computing infrastructure [1] "driving innovation, research & growth in quantum technology" [1].
 
 ## Could not verify
-- [UNVERIFIED] While franchise expansion is mentioned [11], it is unclear if the chain intends to expand internationally outside of the Philippines [11].
-- [UNVERIFIED] The specific financial impact of the ₱17 Tuesday promotion on annual revenue remains unknown [3].
-- [UNVERIFIED] Future 2027 expansion goals for Zark's are not explicitly confirmed in the provided texts, as the source discusses American chains [3].
+- No reliable information was found regarding the existence or operations of Zorblat Quantum Noodles Inc. [4] [6].
 
 ## Sources
-- [1] https://menus.ph/zarks-burger-menu/
-- [3] https://www.facebook.com/zarksburgersph/
-- [6] https://zark-s-burgers.wheree.com/
-- [7] https://x.com/zarksburgers
-- [8] https://www.tiktok.com/@zarksburgers
-- [9] https://www.instagram.com/zarksburgers/reels/
-- [10] https://www.manilashopper.com/2026/05/zarks-burgers-store-openings-launch.html
-- [11] https://www.facebook.com/zarksburgersph/posts/big-flavors-bigger-opportunities-were-now-open-for-franchisingbe-a-partner-of-za/1452633823573365/
+- [1] https://thequantuminsider.com/2026/12/15/top-quantum-computing-companies/
+- [3] https://www.globalgrowthinsights.com/blog/16-biggest-instant-noodles-companies-in-the-world-global-growth-insights-1128
+- [4] https://opencorporates.com/companies/be/1003622970
+- [5] https://www.instagram.com/quantumnoodles/
+- [6] https://www.instagram.com/popular/zorblat/

@@ -1,6 +1,7 @@
 import os
 import re
 import sys
+import time
 
 MODEL = "gemini-3.1-flash-lite"
 
@@ -92,7 +93,8 @@ def run_agent():
     guard = Guard()
     business = input("Business name: ").strip()
     if not business:
-        raise SystemExit("Please type a business name.")
+        raise SystemExit("Please type a business name.")  
+    start = time.time()
 
     results = []
     for topic in ["products", "customers", "social media website",
@@ -150,6 +152,7 @@ SOURCES:
             brief += f"- [{number}] {r['href']}\n"
 
     print(brief)
+    print(f"Time: {time.time() - start:.0f} seconds")
     guard.run("publish", publish, brief)
     print(f"Done. Steps: {guard.steps}, cost: ${guard.cost:.5f}")
 
